@@ -27,4 +27,9 @@ At the time of writing, there are currently two blocking issues in Gala that cau
 [#970](https://github.com/elementary/gala/issues/970) \
 [#971](https://github.com/elementary/gala/issues/971)
 
-Commenting out the relevant sections of the Gala code so that those classes are not initialized is enough to get the Wayland session running, but it's still far from usable after that due to Plank not being compatible with Wayland and Wingpanel not sizing/positioning itself correctly.
+Commenting out these sections of the Gala code so that those classes are not initialized is enough to get the Wayland session running:
+
+- https://github.com/elementary/gala/blob/9efc2b990e600ed022c818fd4554d7c57bd69edf/src/WindowManager.vala#L345-L353
+- https://github.com/elementary/gala/blob/9efc2b990e600ed022c818fd4554d7c57bd69edf/src/ShadowEffect.vala#L43-L46
+- https://github.com/elementary/gala/blob/9efc2b990e600ed022c818fd4554d7c57bd69edf/src/ShadowEffect.vala#L108-L115
+

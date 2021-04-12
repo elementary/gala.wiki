@@ -6,7 +6,7 @@ If you are interesting in hacking on Pantheon's Wayland support, you will need t
 Name=Pantheon (Wayland)
 Comment=This session provides elementary experience
 Exec=gnome-session --builtin --session=pantheon-wayland
-TryExec=wingpanel
+TryExec=io.elementary.wingpanel
 Icon=
 DesktopNames=Pantheon
 Type=Application

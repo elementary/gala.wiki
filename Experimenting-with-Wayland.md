@@ -15,6 +15,8 @@ Gtk.StyleContext and Gtk.WidgetPath are currently broken in Gala Wayland, so you
 
 After this, the Wayland session will run, but it's still a long way from being usable due to Plank being completely incompatible with Wayland and Wingpanel not being able to size/position itself correctly. There will be a number of other bugs that haven't been found yet. Here be dragons.
 
+Development progress is being tracked in [this project](https://github.com/orgs/elementary/projects/118)
+
 To use X11 apps you need to install Xwayland:
 ```
 sudo apt install xwayland

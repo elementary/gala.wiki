@@ -8,7 +8,7 @@ ninja install
 
 Once the Wayland session is installed, the greeter should offer the choice between Pantheon and Pantheon (Wayland).
 
-Gala already can run in Wayland mode, but it's still a long way from being usable due to Plank being completely incompatible with Wayland and Wingpanel not being able to size/position itself correctly. There will be a number of other bugs that haven't been found yet. Here be dragons.
+Gala already can run in Wayland mode and as of now it's somewhat usable with wingpanel and the new dock being positioned correctly. However there are and will be a number of other bugs that haven't been found yet. Here be dragons.
 
 Development progress is being tracked in [this project](https://github.com/orgs/elementary/projects/118)
 
